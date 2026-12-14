@@ -23,7 +23,7 @@ Because Cloudflare Workers Builds deploys every accepted `main` commit, the GitH
 
 - `Locked build and smoke tests`
 - `Native tests (ubuntu-24.04)`
-- `Native tests (macos-14)`
+- `Native tests (macos-14)` (stable required check name; runs on `macos-26`)
 - `Native tests (windows-2022)`
 
 Do not merge if the rule is absent, stale, or bypassed. Update the rule whenever workflow job names change.
