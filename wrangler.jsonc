@@ -7,8 +7,8 @@
   "preview_urls": true,
   "routes": [
     {
-      "pattern": "paprika.stanislas.cloud",
-      "custom_domain": true
+      "pattern": "paprika.stanislas.cloud/*",
+      "zone_name": "stanislas.cloud"
     }
   ],
   "assets": {
